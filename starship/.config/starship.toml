@@ -1,0 +1,44 @@
+# Single quotes for TOML, backslashes for Starship
+format = '''
+[┌──\(](bold blue)$username[㉿](bold white)$hostname[\)-\[](bold blue)$directory[\]](bold blue) $git_branch$python$dotnet
+[└─](bold blue)$character'''
+
+# Force the username to always show
+[username]
+show_always = true
+format = "[$user]($style)"
+style_user = "bold blue"
+
+# Force the hostname to always show
+[hostname]
+ssh_only = false
+format = "[$hostname]($style)"
+style = "bold blue"
+
+# Directory formatting
+[directory]
+style = "bold white"
+format = "[$path]($style)"
+truncation_length = 3
+truncate_to_repo = false
+
+# The prompt character ($ for standard, # for root)
+[character]
+success_symbol = "[\\$](bold white) "
+error_symbol = "[\\$](bold red) "
+
+# Keep your developer integrations, just push them to the right
+[git_branch]
+symbol = "🌱 "
+truncation_length = 4
+truncation_symbol = ""
+format = "[$symbol$branch]($style) "
+
+[python]
+symbol = "🐍 "
+pyenv_version_name = true
+format = "[$symbol$version]($style) "
+
+[dotnet]
+symbol = "🌐 "
+format = "[$symbol$version]($style) "
