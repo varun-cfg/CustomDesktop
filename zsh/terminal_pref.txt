@@ -1,0 +1,3 @@
+Palette: Horizon
+Custom Font: Nimbus Mono PS 13
+

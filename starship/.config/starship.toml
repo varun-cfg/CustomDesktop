@@ -30,7 +30,7 @@ error_symbol = "[\\$](bold red) "
 # Keep your developer integrations, just push them to the right
 [git_branch]
 symbol = "🌱 "
-truncation_length = 4
+truncation_length = 20
 truncation_symbol = ""
 format = "[$symbol$branch]($style) "
 
